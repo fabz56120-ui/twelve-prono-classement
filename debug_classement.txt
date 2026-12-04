@@ -64,6 +64,7 @@ J9
 J10
 J11
 J12
+J13
 CLASSEMENT
 Rang
 	
@@ -159,34 +160,34 @@ Provence Rugby
 	
 46
 	
-12
+13
 	
 10
 	
 1
 	
-1
+2
 	
 4
 	
-402
+415
 	
-259
+295
 	
-+143
++120
 	
-V
 N
 V
 D
 V
+D
 	
 
-BO
+CAB
 
-3 décembre
+10 décembre
 
-À l'extérieur
+À domicile
 
 FC Grenoble Rugby
 	
@@ -251,6 +252,39 @@ V
 ASBH
 
 4 décembre
+
+À l'extérieur
+
+Biarritz Olympique PB
+	
+33
+	
+13
+	
+7
+	
+1
+	
+5
+	
+3
+	
+367
+	
+404
+	
+-37
+	
+V
+D
+V
+D
+V
+	
+
+USD
+
+11 décembre
 
 À l'extérieur
 
@@ -416,39 +450,6 @@ D
 VRDR
 
 4 décembre
-
-À domicile
-
-Biarritz Olympique PB
-	
-28
-	
-12
-	
-6
-	
-1
-	
-5
-	
-2
-	
-331
-	
-391
-	
--60
-	
-D
-V
-D
-V
-D
-	
-
-PR
-
-3 décembre
 
 À domicile
 
