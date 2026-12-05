@@ -125,36 +125,36 @@ Etat de forme
 Prochain match
 Oyonnax Rugby
 	
-47
+52
 	
-12
+13
 	
-10
+11
 	
 0
 	
 2
 	
-7
+8
 	
-442
+503
 	
-251
+256
 	
-+191
++247
 	
-D
 V
 D
 V
 V
+V
 	
 
-FCG
+SN
 
-4 décembre
+11 décembre
 
-À domicile
+À l'extérieur
 
 Provence Rugby
 	
@@ -189,25 +189,25 @@ CAB
 
 À domicile
 
-FC Grenoble Rugby
+CA Brive
 	
-39
+40
 	
-12
+13
 	
 9
 	
 0
 	
-3
+4
 	
-3
+4
 	
-370
+439
 	
-296
+304
 	
-+74
++135
 	
 V
 V
@@ -216,31 +216,64 @@ V
 V
 	
 
-OYO
+PR
 
-4 décembre
+10 décembre
 
 À l'extérieur
 
-CA Brive
+FC Grenoble Rugby
 	
-36
+39
 	
-12
+13
 	
-8
+9
 	
 0
 	
 4
 	
-4
+3
 	
-422
+375
 	
-296
+357
 	
-+126
++18
+	
+V
+D
+V
+V
+D
+	
+
+USON
+
+11 décembre
+
+À domicile
+
+Stade Aurillacois
+	
+36
+	
+13
+	
+7
+	
+0
+	
+6
+	
+8
+	
+481
+	
+407
+	
++74
 	
 D
 V
@@ -249,11 +282,44 @@ D
 V
 	
 
-ASBH
+SUA
 
-4 décembre
+11 décembre
 
 À l'extérieur
+
+SU Agen
+	
+35
+	
+13
+	
+7
+	
+0
+	
+6
+	
+7
+	
+404
+	
+339
+	
++65
+	
+D
+V
+D
+V
+V
+	
+
+SA
+
+11 décembre
+
+À domicile
 
 Biarritz Olympique PB
 	
@@ -288,69 +354,69 @@ USD
 
 À l'extérieur
 
+US Montauban
+	
+33
+	
+13
+	
+8
+	
+0
+	
+5
+	
+1
+	
+321
+	
+421
+	
+-100
+	
+V
+D
+V
+D
+V
+	
+
+CR
+
+11 décembre
+
+À l'extérieur
+
 Valence Romans
 	
 32
 	
-12
+13
 	
 6
 	
 0
-	
-6
-	
-8
-	
-397
-	
-320
-	
-+77
-	
-V
-D
-V
-V
-V
-	
-
-USM
-
-4 décembre
-
-À l'extérieur
-
-Stade Aurillacois
-	
-31
-	
-12
-	
-6
-	
-0
-	
-6
 	
 7
 	
+8
+	
 430
 	
-390
+360
 	
-+40
++70
 	
-V
 D
+V
 V
 V
 D
 	
 
-SA XV
+RCN
 
-4 décembre
+11 décembre
 
 À domicile
 
@@ -358,174 +424,108 @@ Soyaux-Angoulême XV
 	
 30
 	
-12
+13
 	
 6
 	
 1
 	
-5
+6
 	
 4
 	
-366
+383
 	
-288
+339
 	
-+78
++44
 	
-V
 D
-V
-D
-V
-	
-
-SA
-
-4 décembre
-
-À l'extérieur
-
-SU Agen
-	
-30
-	
-12
-	
-6
-	
-0
-	
-6
-	
-6
-	
-358
-	
-318
-	
-+40
-	
-V
-D
-V
-D
-V
-	
-
-RCN
-
-4 décembre
-
-À l'extérieur
-
-US Montauban
-	
-29
-	
-12
-	
-7
-	
-0
-	
-5
-	
-1
-	
-281
-	
-388
-	
--107
-	
-V
 V
 D
 V
 D
 	
 
-VRDR
+ASBH
 
-4 décembre
+11 décembre
 
 À domicile
 
 Colomiers Rugby
 	
-27
+28
 	
-12
+13
 	
 5
 	
 0
 	
-7
+8
 	
-7
+8
 	
-394
+428
 	
-347
+386
 	
-+47
++42
 	
-D
 V
 V
 D
 V
+D
 	
 
-SN
+USM
 
-4 décembre
+11 décembre
 
-À l'extérieur
+À domicile
 
 US Dax
 	
 25
 	
-12
+13
 	
 5
 	
 1
 	
-6
+7
 	
 3
 	
-343
+367
 	
-441
+494
 	
--98
+-127
 	
-D
 N
 D
 V
 D
+D
 	
 
-USON
+BO
 
-4 décembre
+11 décembre
 
-À l'extérieur
+À domicile
 
 Nissa Rugby
 	
-21
+25
 	
-12
+13
 	
-4
+5
 	
 0
 	
@@ -533,22 +533,22 @@ Nissa Rugby
 	
 5
 	
-309
+348
 	
-360
+394
 	
--51
+-46
 	
-D
 V
 V
 D
 D
+V
 	
 
-CR
+OYO
 
-4 décembre
+11 décembre
 
 À domicile
 
@@ -556,54 +556,21 @@ RC Narbonnais
 	
 16
 	
-12
+13
 	
 3
-	
-0
-	
-9
-	
-4
-	
-329
-	
-456
-	
--127
-	
-V
-D
-D
-D
-D
-	
-
-SUA
-
-4 décembre
-
-À domicile
-
-AS Béziers Hérault
-	
-11
-	
-12
-	
-2
 	
 0
 	
 10
 	
-3
+4
 	
-224
+350
 	
-446
+502
 	
--222
+-152
 	
 D
 D
@@ -612,44 +579,77 @@ D
 D
 	
 
-CAB
+VRDR
 
-4 décembre
+11 décembre
 
-À domicile
+À l'extérieur
 
 USON Nevers
 	
-9
+14
 	
-12
+13
 	
-1
+2
 	
 0
 	
 11
 	
-5
+6
 	
-251
+304
 	
-402
+426
 	
--151
+-122
 	
-D
 D
 D
 V
 D
+V
 	
 
-USD
+FCG
 
-4 décembre
+11 décembre
 
-À domicile
+À l'extérieur
+
+AS Béziers Hérault
+	
+11
+	
+13
+	
+2
+	
+0
+	
+11
+	
+3
+	
+232
+	
+463
+	
+-231
+	
+D
+D
+D
+D
+D
+	
+
+SA XV
+
+11 décembre
+
+À l'extérieur
 
   Qualifiés pour les demi-finales
 
