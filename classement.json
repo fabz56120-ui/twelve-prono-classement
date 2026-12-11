@@ -16,23 +16,23 @@
         {
             "position": 2,
             "equipe": "Provence Rugby",
-            "victoires": 10,
+            "victoires": 11,
             "nuls": 1,
             "defaites": 2,
-            "pointsPour": 415,
-            "pointsContre": 295,
-            "difference": 120,
-            "points": 46
+            "pointsPour": 463,
+            "pointsContre": 315,
+            "difference": 148,
+            "points": 51
         },
         {
             "position": 3,
             "equipe": "CA Brive",
             "victoires": 9,
             "nuls": 0,
-            "defaites": 4,
-            "pointsPour": 439,
-            "pointsContre": 304,
-            "difference": 135,
+            "defaites": 5,
+            "pointsPour": 459,
+            "pointsContre": 352,
+            "difference": 107,
             "points": 40
         },
         {

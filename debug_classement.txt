@@ -19,6 +19,9 @@ MYRUGBY
 TOUS LES SITES LNR
 Connexion
 Billetterie
+
+La billetterie de la finale de l'In Extenso SUPERSEVENS est ouverte
+
 CLASSEMENT
 Accueil 
 Classement compétition 
@@ -65,6 +68,7 @@ J10
 J11
 J12
 J13
+J14
 CLASSEMENT
 Rang
 	
@@ -158,69 +162,69 @@ SN
 
 Provence Rugby
 	
-46
+51
 	
-13
+14
 	
-10
+11
 	
 1
 	
 2
 	
-4
+5
 	
-415
+463
 	
-295
+315
 	
-+120
++148
 	
-N
 V
 D
 V
 D
+V
 	
 
-CAB
+USON
 
-10 décembre
+18 décembre
 
-À domicile
+À l'extérieur
 
 CA Brive
 	
 40
 	
-13
+14
 	
 9
 	
 0
 	
-4
+5
 	
 4
 	
-439
+459
 	
-304
+352
 	
-+135
++107
 	
-V
 V
 D
 V
 V
+D
 	
 
-PR
+SA XV
 
-10 décembre
+18 décembre
 
-À l'extérieur
+À domicile
 
 FC Grenoble Rugby
 	
