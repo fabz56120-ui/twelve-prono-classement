@@ -19,9 +19,6 @@ MYRUGBY
 TOUS LES SITES LNR
 Connexion
 Billetterie
-
-La billetterie de la finale de l'In Extenso SUPERSEVENS est ouverte
-
 CLASSEMENT
 Accueil 
 Classement compétition 
@@ -69,6 +66,7 @@ J11
 J12
 J13
 J14
+J15
 CLASSEMENT
 Rang
 	
