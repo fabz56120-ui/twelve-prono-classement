@@ -145,18 +145,18 @@ Oyonnax Rugby
 	
 +274
 	
-D
+V
 V
 V
 V
 V
 	
 
-CR
+SA XV
 
-18 décembre
+7 janvier
 
-À domicile
+À l'extérieur
 
 Provence Rugby
 	
@@ -178,38 +178,38 @@ Provence Rugby
 	
 +148
 	
-V
 D
 V
 D
+V
 V
 	
 
-USON
+VRDR
 
-18 décembre
+8 janvier
 
-À l'extérieur
+À domicile
 
 FC Grenoble Rugby
 	
 44
 	
-14
+15
 	
 10
 	
 0
 	
-4
+5
 	
 4
 	
-411
+428
 	
-373
+397
 	
-+38
++31
 	
 V
 V
@@ -244,18 +244,18 @@ CA Brive
 	
 +107
 	
-V
 D
 V
 V
+D
 D
 	
 
-SA XV
+CR
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
 SU Agen
 	
@@ -277,18 +277,18 @@ SU Agen
 	
 +75
 	
-V
 D
 V
 V
 V
+D
 	
 
-VRDR
+USON
 
-18 décembre
+8 janvier
 
-À l'extérieur
+À domicile
 
 US Montauban
 	
@@ -310,18 +310,18 @@ US Montauban
 	
 -95
 	
-D
 V
 D
 V
 V
+D
 	
 
-SN
+RCN
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
 Valence Romans
 	
@@ -345,16 +345,16 @@ Valence Romans
 	
 V
 V
-V
 D
+V
 V
 	
 
-SUA
+PR
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
 Stade Aurillacois
 	
@@ -377,17 +377,17 @@ Stade Aurillacois
 +64
 	
 V
-V
 D
 V
 D
+V
 	
 
-RCN
+BO
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
 Soyaux-Angoulême XV
 	
@@ -409,16 +409,49 @@ Soyaux-Angoulême XV
 	
 +79
 	
-V
 D
 V
 D
+V
 V
 	
 
-CAB
+OYO
 
-18 décembre
+7 janvier
+
+À domicile
+
+US Dax
+	
+34
+	
+15
+	
+7
+	
+1
+	
+7
+	
+4
+	
+420
+	
+521
+	
+-101
+	
+V
+D
+D
+V
+V
+	
+
+SN
+
+8 janvier
 
 À l'extérieur
 
@@ -442,51 +475,18 @@ Biarritz Olympique PB
 	
 -56
 	
-D
 V
 D
 V
 D
-	
-
-ASBH
-
-18 décembre
-
-À l'extérieur
-
-US Dax
-	
-30
-	
-14
-	
-6
-	
-1
-	
-7
-	
-4
-	
-396
-	
-504
-	
--108
-	
-V
-D
-D
-V
 V
 	
 
-SN
+SA
 
 8 janvier
 
-À l'extérieur
+À domicile
 
 Colomiers Rugby
 	
@@ -508,18 +508,18 @@ Colomiers Rugby
 	
 +37
 	
-V
 D
 V
+D
 D
 D
 	
 
-OYO
+CAB
 
-18 décembre
+8 janvier
 
-À l'extérieur
+À domicile
 
 Nissa Rugby
 	
@@ -541,18 +541,18 @@ Nissa Rugby
 	
 -73
 	
-V
 D
 D
 V
 D
+V
 	
 
-USM
+USD
 
-18 décembre
+8 janvier
 
-À l'extérieur
+À domicile
 
 RC Narbonnais
 	
@@ -581,11 +581,11 @@ D
 D
 	
 
-SA
+USM
 
-18 décembre
+8 janvier
 
-À l'extérieur
+À domicile
 
 USON Nevers
 	
@@ -607,18 +607,18 @@ USON Nevers
 	
 -142
 	
-D
 V
 D
 V
+D
 D
 	
 
-PR
+SUA
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
 AS Béziers Hérault
 	
@@ -647,11 +647,11 @@ D
 D
 	
 
-BO
+FCG
 
-18 décembre
+8 janvier
 
-À domicile
+À l'extérieur
 
   Qualifiés pour les demi-finales
 

@@ -29,10 +29,10 @@
             "equipe": "FC Grenoble Rugby",
             "victoires": 10,
             "nuls": 0,
-            "defaites": 4,
-            "pointsPour": 411,
-            "pointsContre": 373,
-            "difference": 38,
+            "defaites": 5,
+            "pointsPour": 428,
+            "pointsContre": 397,
+            "difference": 31,
             "points": 44
         },
         {
@@ -103,6 +103,17 @@
         },
         {
             "position": 10,
+            "equipe": "US Dax",
+            "victoires": 7,
+            "nuls": 1,
+            "defaites": 7,
+            "pointsPour": 420,
+            "pointsContre": 521,
+            "difference": -101,
+            "points": 34
+        },
+        {
+            "position": 11,
             "equipe": "Biarritz Olympique PB",
             "victoires": 7,
             "nuls": 1,
@@ -111,17 +122,6 @@
             "pointsContre": 433,
             "difference": -56,
             "points": 33
-        },
-        {
-            "position": 11,
-            "equipe": "US Dax",
-            "victoires": 6,
-            "nuls": 1,
-            "defaites": 7,
-            "pointsPour": 396,
-            "pointsContre": 504,
-            "difference": -108,
-            "points": 30
         },
         {
             "position": 12,
